@@ -23,10 +23,24 @@ object-oriented programming and software design.
 
 ## Current Architecture
 
-Bank
- └── Customer
-      └── Account
-           └── Transaction
+banking-app
+│
+├── src/main/java
+│   └── com.java_console_bank_app.banking_app
+│       ├── Account.java
+│       ├── Bank.java
+│       ├── BankingApp.java
+│       ├── Customer.java
+│       └── Transaction.java
+│
+├── src/test/java
+│   └── com.java_console_bank_app.banking_app
+│       └── AppTest.java
+│
+├── pom.xml
+├── README.md
+├── src
+└── target
 
 ## Future Improvements
 
