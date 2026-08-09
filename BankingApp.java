@@ -24,7 +24,7 @@ public class BankingApp {
 
         bank.addCustomer(customer1);
 
-        // CUSTOMER 2
+        // Customer 2
         Account account2 = new Account(
                 "141186",
                 50000.00
